@@ -24,7 +24,10 @@ The module "_vga_driver_to_frame_buf.v_" was borrowed from a project on Canvas c
 ## Gameplay Screen
 ![](https://i.imgur.com/TNJPVCI.jpeg)
 
-Video of Losing
-
 Video of Winning
+[video.zip](https://github.com/user-attachments/files/18115846/video.zip)
+
+Video of Losing
+[losingvideo.zip](https://github.com/user-attachments/files/18115862/losingvideo.zip)
+
 
